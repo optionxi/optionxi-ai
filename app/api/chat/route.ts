@@ -146,7 +146,7 @@ export async function POST(req: Request) {
     const result = streamText({
       // model: groq("llama-3.3-70b-versatile"),
       // model:groq("llama3-70b-8192"),
-      model:groq("llama-3.1-8b-instant"),
+      model: groq("openai/gpt-oss-20b"),
       messages,
       toolCallStreaming: true,
       system,
