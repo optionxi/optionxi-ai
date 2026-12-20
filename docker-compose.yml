@@ -1,0 +1,10 @@
+services:
+  optionxi-ai:
+    container_name: optionxi-ai
+    build:
+      context: .
+    ports:
+      - "3005:3000"
+    env_file:
+      - .env
+    restart: unless-stopped
